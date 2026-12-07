@@ -2,6 +2,16 @@
 <h1 align="center">Hi <img width="35" src="./src/waving.gif"> i'm Bakli !</h1>
 
 
+---
+
+# 🌐 My Social Media
+
+<div align="center">
+  <a href="https://tryhackme.com/p/NHBakli"><img src="https://pbs.twimg.com/profile_images/2127773066428055552/cwyFNHjc_400x400.jpg" alt="TryHackMe" width="60" height="60"></a>
+</div>
+
+---
+
 ![](https://komarev.com/ghpvc/?username=NHBakli&color=FF5500)
 
 ---
@@ -50,9 +60,9 @@
 
 ---
 
-### N'hésitez pas à explorer mes dépôts pour découvrir mes projets et contributions. Si vous avez des questions ou des suggestions, n'hésitez pas à me contacter. Je suis toujours ouvert aux collaborations et aux idées nouvelles !
+### Feel free to browse my repositories to check out my projects and contributions. If you have any questions or suggestions, please don't hesitate to contact me. I'm always open to collaborations and new ideas!
 
 ---
 
-### 🚀 Merci de visiter mon profil !   
+### 🚀 Thank you for visiting my profile!
 </div>
