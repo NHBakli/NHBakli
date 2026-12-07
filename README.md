@@ -9,7 +9,7 @@
 
 # 🧰 My Skills
 
-  <img src="https://cdn.prod.website-files.com/610bb663a35dd3364ddbf08c/630899741684b330c2e6829a_infrastructure-ansible-heasder-min.png" alt="Ansible" width="60" height="60">
+  <img src="https://miro.medium.com/1*OenaxkGxAt0vykPBJynO2g.jpeg" alt="Ansible" width="60" height="60">
   <img src="https://cdn.clever-cloud.com/uploads/2025/08/icons8-terraform.svg" alt="Terraform" width="60" height="60">
   <img src="https://www.ux-republic.com/wp-content/uploads/2017/05/docker.png" alt="Docker" width="60" height="60">
   <img src="https://www.ovhcloud.com/sites/default/files/styles/text_media_horizontal/public/2021-04/K8S-logo.png" alt="Kubernetes" width="60" height="60">
