@@ -5,13 +5,6 @@
 
 ![](https://komarev.com/ghpvc/?username=NHBakli&color=FF5500)
 
-# 🌐 My Social Media
-
-<div align="center">
-  <a href="https://twitter.com/nhbakli"><img src="https://i.imgur.com/Nws3raA.png" alt="Twitter" width="60" height="60"></a>
-  <a href="https://discord.com/users/532258198435004461"><img src="https://i.imgur.com/slXlcAz.png" alt="Discord" width="60" height="60"></a>
-</div>
-
 ---
 
 # 🧰 My Skills
@@ -41,6 +34,12 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/2048px-Git_icon.svg.png" alt="GIT" width="60" height="60">
   <img src="https://cdn.worldvectorlogo.com/logos/xampp.svg" alt="XAMPP" width="60" height="60">
   <img src="https://imgur.com/u5JmiQy.png" alt="Figma" width="60" height="60">
+  <img src="https://www.ux-republic.com/wp-content/uploads/2017/05/docker.png" alt="Docker" width="60" height="60">
+  <img src="https://www.ovhcloud.com/sites/default/files/styles/text_media_horizontal/public/2021-04/K8S-logo.png" alt="Kubernetes" width="60" height="60">
+  <img src="https://www.factorfx.com/wp-content/uploads/2024/04/proxmox-logo-stacked-color-1.png" alt="Proxmox" width="60" height="60">
+  <img src="https://play-lh.googleusercontent.com/aBibtk4d6ES1Quncn2Q4w6xApFZzJxEhh9DO0_qROmadV3_V3Z_wXKADkoww6yZffOmNBMYc8bDq6klS_YWpiLg" alt="OpenVPN" width="60" height="60">
+  <img src="https://cdn.prod.website-files.com/610bb663a35dd3364ddbf08c/630899741684b330c2e6829a_infrastructure-ansible-heasder-min.png" alt="Ansible" width="60" height="60">
+  <img src="https://cdn.clever-cloud.com/uploads/2025/08/icons8-terraform.svg" alt="Terraform" width="60" height="60">
 
 
 ---
