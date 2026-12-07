@@ -27,12 +27,16 @@
   <img src="https://i.imgur.com/ZZxpMuV.png" alt="JS" width="60" height="60">
   <img src="https://cdn.worldvectorlogo.com/logos/typescript-2.svg" alt="TS" width="60" height="60">
   <img src="https://i.imgur.com/pBbMxJu.png" alt="Python" width="60" height="60">
+  <img src="https://assets.axopen.com/assets/uploads/226777_738cec596d.png" alt="Java" width="60" height="60">
   <img src="https://w7.pngwing.com/pngs/452/24/png-transparent-js-logo-node-logos-and-brands-icon.png" alt="Node JS" width="60" height="60">
   <img src="https://consultant-webdesigner.fr/wp-content/uploads/2020/04/bootstrap_4-icon.png" alt="bootstrap" width="60" height="60">
   <img src="https://www.drupal.org/files/project-images/screenshot_361.png" alt="Tailwwind CSS" width="60" height="60">
   <img src="https://cdn.freebiesupply.com/logos/large/2x/react-1-logo-png-transparent.png" alt="ReactJS" width="60" height="60">
   <img src="https://aurelien-loyer.fr/codelab-nestjs/img/logo.svg" alt="NestJS" width="60" height="60">
   <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" alt="NextJS" width="60" height="60">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Vue.js_Logo_2.svg/1280px-Vue.js_Logo_2.svg.png" alt="VueJS" width="60" height="60">
+  <img src="https://www.neosoft.fr/wp-content/uploads/2023/02/angular.png" alt="Angular" width="60" height="60">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDH8asEqDAKleS2uxEvEN9HakjllKx_REAC1KAb4AT6Q&s=10" alt="Sprint Boot" width="60" height="60">
   <img src="https://w7.pngwing.com/pngs/925/447/png-transparent-express-js-node-js-javascript-mongodb-node-js-text-trademark-logo.png" alt="ExpressJS" width="60" height="60">
   <img src="https://cdn.worldvectorlogo.com/logos/visual-studio-code-1.svg" alt="VS Code" width="60" height="60">
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/WebStorm_Icon.png" alt="Webstorm" width="60" height="60">
