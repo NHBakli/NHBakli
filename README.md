@@ -2,8 +2,6 @@
 <h1 align="center">Hi <img width="35" src="./src/waving.gif"> i'm Bakli !</h1>
 
 
----
-
 # 🌐 My Social Media
 
 <div align="center">
