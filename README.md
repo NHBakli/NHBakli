@@ -9,7 +9,14 @@
 
 # 🧰 My Skills
 
-
+  <img src="https://cdn.prod.website-files.com/610bb663a35dd3364ddbf08c/630899741684b330c2e6829a_infrastructure-ansible-heasder-min.png" alt="Ansible" width="60" height="60">
+  <img src="https://cdn.clever-cloud.com/uploads/2025/08/icons8-terraform.svg" alt="Terraform" width="60" height="60">
+  <img src="https://www.ux-republic.com/wp-content/uploads/2017/05/docker.png" alt="Docker" width="60" height="60">
+  <img src="https://www.ovhcloud.com/sites/default/files/styles/text_media_horizontal/public/2021-04/K8S-logo.png" alt="Kubernetes" width="60" height="60">
+  <img src="https://www.factorfx.com/wp-content/uploads/2024/04/proxmox-logo-stacked-color-1.png" alt="Proxmox" width="60" height="60">
+  <img src="https://play-lh.googleusercontent.com/aBibtk4d6ES1Quncn2Q4w6xApFZzJxEhh9DO0_qROmadV3_V3Z_wXKADkoww6yZffOmNBMYc8bDq6klS_YWpiLg" alt="OpenVPN" width="60" height="60">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Microsoft_Azure.svg/1280px-Microsoft_Azure.svg.png" alt="Microsoft Azure" width="60" height="60">
+  <img src="https://assets.eu.omerlo.app/39c07cbb-4622-47f4-95f5-b0c43e3b1138/community/5d2c3a1b-796a-4b5a-bd39-fc95afeb182d.png" alt="AWS" width="60" height="60">
   <img src="https://imgur.com/BZQoAH7.png" alt="HTML" width="60" height="60">
   <img src="https://img.magnific.com/vecteurs-premium/illustration-conception-icone-vectorielle-css_1174953-62649.jpg" alt="CSS" width="60" height="60">
   <img src="https://cdn.freebiesupply.com/logos/thumbs/2x/sass-1-logo.png" alt="SCSS" width="60" height="60">
@@ -34,14 +41,6 @@
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/3840px-Git_icon.svg.png" alt="GIT" width="60" height="60">
   <img src="https://cdn.worldvectorlogo.com/logos/xampp.svg" alt="XAMPP" width="60" height="60">
   <img src="https://imgur.com/u5JmiQy.png" alt="Figma" width="60" height="60">
-  <img src="https://cdn.prod.website-files.com/610bb663a35dd3364ddbf08c/630899741684b330c2e6829a_infrastructure-ansible-heasder-min.png" alt="Ansible" width="60" height="60">
-  <img src="https://cdn.clever-cloud.com/uploads/2025/08/icons8-terraform.svg" alt="Terraform" width="60" height="60">
-  <img src="https://www.ux-republic.com/wp-content/uploads/2017/05/docker.png" alt="Docker" width="60" height="60">
-  <img src="https://www.ovhcloud.com/sites/default/files/styles/text_media_horizontal/public/2021-04/K8S-logo.png" alt="Kubernetes" width="60" height="60">
-  <img src="https://www.factorfx.com/wp-content/uploads/2024/04/proxmox-logo-stacked-color-1.png" alt="Proxmox" width="60" height="60">
-  <img src="https://play-lh.googleusercontent.com/aBibtk4d6ES1Quncn2Q4w6xApFZzJxEhh9DO0_qROmadV3_V3Z_wXKADkoww6yZffOmNBMYc8bDq6klS_YWpiLg" alt="OpenVPN" width="60" height="60">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Microsoft_Azure.svg/1280px-Microsoft_Azure.svg.png" alt="Microsoft Azure" width="60" height="60">
-  <img src="https://assets.eu.omerlo.app/39c07cbb-4622-47f4-95f5-b0c43e3b1138/community/5d2c3a1b-796a-4b5a-bd39-fc95afeb182d.png" alt="AWS" width="60" height="60">
 
 ---
 
