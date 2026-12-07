@@ -1,7 +1,6 @@
 <div align="center">
 <h1 align="center">Hi <img width="35" src="./src/waving.gif"> i'm Bakli !</h1>
 
----
 
 ![](https://komarev.com/ghpvc/?username=NHBakli&color=FF5500)
 
