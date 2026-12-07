@@ -12,8 +12,11 @@
   <img src="https://miro.medium.com/1*OenaxkGxAt0vykPBJynO2g.jpeg" alt="Ansible" width="60" height="60">
   <img src="https://cdn.clever-cloud.com/uploads/2025/08/icons8-terraform.svg" alt="Terraform" width="60" height="60">
   <img src="https://www.ux-republic.com/wp-content/uploads/2017/05/docker.png" alt="Docker" width="60" height="60">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Jenkins_logo.svg/960px-Jenkins_logo.svg.png" alt="Jenkins" width="60" height="60">
   <img src="https://www.ovhcloud.com/sites/default/files/styles/text_media_horizontal/public/2021-04/K8S-logo.png" alt="Kubernetes" width="60" height="60">
   <img src="https://www.factorfx.com/wp-content/uploads/2024/04/proxmox-logo-stacked-color-1.png" alt="Proxmox" width="60" height="60">
+  <img src="https://img-c.udemycdn.com/course/304x171/6947739_e4a0.jpg" alt="Stack ELK" width="60" height="60">
+  <img src="https://www.stackhero.io/images/servicesLogos/openGraphVersions/grafana.png" alt="Grafana" width="60" height="60"> 
   <img src="https://play-lh.googleusercontent.com/aBibtk4d6ES1Quncn2Q4w6xApFZzJxEhh9DO0_qROmadV3_V3Z_wXKADkoww6yZffOmNBMYc8bDq6klS_YWpiLg" alt="OpenVPN" width="60" height="60">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Microsoft_Azure.svg/1280px-Microsoft_Azure.svg.png" alt="Microsoft Azure" width="60" height="60">
   <img src="https://assets.eu.omerlo.app/39c07cbb-4622-47f4-95f5-b0c43e3b1138/community/5d2c3a1b-796a-4b5a-bd39-fc95afeb182d.png" alt="AWS" width="60" height="60">
